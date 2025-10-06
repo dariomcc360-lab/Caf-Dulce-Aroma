@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Café Dulce Aroma</title>
+</head>
+<body style="font-family: Arial; margin:0; padding:0;">
+
+  <!-- Encabezado -->
+  <div style="background-color:#02bcff; color:brown; text-align:center; padding:20px;">
+    <h1>☕ Café Dulce Aroma</h1>
+    <p>En Café Dulce Aroma, cada taza cuenta una historia.<br>
+       Disfruta de nuestro café recién preparado, deliciosos postres y un ambiente cálido.<br>
+       Ven y comparte momentos especiales con amigos y familiares.</p>
+    <img src="cafetería.jpg" alt="cafetería" width="400">
+  </div>
+
+  <hr>
+
+  <!-- Música y Video -->
+  <div style="background-color:#f5deb3; text-align:center; padding:20px;">
+    <p><b>Música de ambiente:</b></p>
+    <audio controls>
+      <source src="musica.mp3" type="audio/mpeg">
+      Tu navegador no soporta el audio.
+    </audio>
+
+    <p><b>Conoce más de nosotros:</b></p>
+    <p>Descubre nuestro café, nuestro ambiente acogedor y la pasión que ponemos en cada taza. ¡Ven a Dulce Aroma y vive una experiencia única!</p>
+    <iframe width="560" height="315" 
+      src="https://www.youtube.com/embed/df3JeXVWYWA?si=SsVu2G56Qb44Gbbt" 
+      title="YouTube video player" frameborder="0" allowfullscreen>
+    </iframe>
+  </div>
+
+  <hr>
+
+  <!-- Formulario -->
+  <h2 style="text-align:center;">Reservar una mesa</h2>
+
+  <form style="max-width: 400px; margin:auto;">
+    
+    <label for="nombre">Nombre:</label><br>
+    <input type="text" id="nombre" name="nombre" required style="width:100%; padding:5px;"><br><br>
+
+    <label for="correo">Correo:</label><br>
+    <input type="email" id="correo" name="correo" required style="width:100%; padding:5px;"><br><br>
+
+    <label for="telefono">Teléfono:</label><br>
+    <input type="tel" id="telefono" name="telefono" 
+    required style="width:100%; 
+    padding:5px;"><br><br>
+
+    <label for="personas">Número de personas:</label><br>
+    <input type="number" id="personas" name="personas" min="1" max="20" style="width:100%; padding:5px;"><br><br>
+
+    <input type="submit" value="Reservar" style="width:100%; padding:8px; background-color:#8B4513; color:white; border:none; cursor:pointer;">
+  </form>
+
+  <!-- Hipervínculo menú -->
+  <p style="text-align:center;">
+    <a href="menu de la cafeteria.html" style="color:brown;">Ver nuestro menú →</a>
+  </p>
+
+  <!-- Footer -->
+  <div style="background-color:#deb887; text-align:center; padding:15px;">
+    <p>© 2025 Café Dulce Aroma - Todos los derechos reservados</p>
+  </div>
+
+</body>
+</html>
+
